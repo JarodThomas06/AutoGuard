@@ -213,7 +213,8 @@ tempCodeRunnerFile.py
 
 # PyPI configuration file
 .pypirc
-
+# AutoGuard personal data
+autoguard_data.json
 # Marimo
 marimo/_static/
 marimo/_lsp/
